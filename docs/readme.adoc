@@ -36,7 +36,7 @@ a|Includes all the assemblies and content modules required for Antora:
   * Navigation: `modules/ROOT/nav.adoc`
 | `rest-api`
 |Build Apicurio Registry REST API documentation from source code.   
-| `antora.yaml`
+| `antora.yml`
 |Component descriptor file for Antora.
 | `local-test-playbook.yml`
 |Antora playbook for test builds. Controls what content is included, what user interface is applied, and where the site is published. 
